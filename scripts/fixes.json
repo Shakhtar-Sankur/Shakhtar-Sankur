@@ -1,0 +1,153 @@
+[
+ {
+  "label": "ESA · pagmo2",
+  "repo": "esa/pagmo2",
+  "n": 660
+ },
+ {
+  "label": "ITER · IMAS-Python",
+  "repo": "iterorganization/IMAS-Python",
+  "n": 152
+ },
+ {
+  "label": "ITER · IMAS-Python",
+  "repo": "iterorganization/IMAS-Python",
+  "n": 151
+ },
+ {
+  "label": "NIST · FiPy",
+  "repo": "usnistgov/fipy",
+  "n": 1243
+ },
+ {
+  "label": "Los Alamos · Kokkos",
+  "repo": "kokkos/kokkos",
+  "n": 9738
+ },
+ {
+  "label": "Idaho NL · MOOSE",
+  "repo": "idaholab/moose",
+  "n": 34496
+ },
+ {
+  "label": "Met Office · Iris",
+  "repo": "SciTools/iris",
+  "n": 7375
+ },
+ {
+  "label": "Met Office · PSyclone",
+  "repo": "stfc/PSyclone",
+  "n": 3668
+ },
+ {
+  "label": "BSC · Autosubmit",
+  "repo": "BSC-ES/autosubmit",
+  "n": 3405
+ },
+ {
+  "label": "BSC · Autosubmit",
+  "repo": "BSC-ES/autosubmit",
+  "n": 3406
+ },
+ {
+  "label": "Estonia · libdigidocpp",
+  "repo": "open-eid/libdigidocpp",
+  "n": 777
+ },
+ {
+  "label": "Estonia · libdigidocpp",
+  "repo": "open-eid/libdigidocpp",
+  "n": 775
+ },
+ {
+  "label": "gem5",
+  "repo": "gem5/gem5",
+  "n": 3762
+ },
+ {
+  "label": "MIT · MEEP",
+  "repo": "NanoComp/meep",
+  "n": 3364
+ },
+ {
+  "label": "MIT · MEEP",
+  "repo": "NanoComp/meep",
+  "n": 3363
+ },
+ {
+  "label": "Harvard · mlsysim",
+  "repo": "harvard-edge/cs249r_book",
+  "n": 2192
+ },
+ {
+  "label": "Contrails · pycontrails",
+  "repo": "contrailcirrus/pycontrails",
+  "n": 453
+ },
+ {
+  "label": "Oxford · PyZX",
+  "repo": "zxcalc/pyzx",
+  "n": 563
+ },
+ {
+  "label": "Oxford · JaxMARL",
+  "repo": "bold-lab-ai/JaxMARL",
+  "n": 206
+ },
+ {
+  "label": "CMU · XGrammar",
+  "repo": "mlc-ai/xgrammar",
+  "n": 1012
+ },
+ {
+  "label": "Google · XLA",
+  "repo": "openxla/xla",
+  "n": 52906,
+  "landed_via": 53124
+ },
+ {
+  "label": "IBM Quantum · Relay-BP",
+  "repo": "trmue/relay",
+  "n": 49
+ },
+ {
+  "label": "NVIDIA · Ising",
+  "repo": "NVIDIA/Ising-Decoding",
+  "n": 98
+ },
+ {
+  "label": "NVIDIA · Ising",
+  "repo": "NVIDIA/Ising-Decoding",
+  "n": 99
+ },
+ {
+  "label": "Apple · MLX",
+  "repo": "ml-explore/mlx",
+  "n": 4737
+ },
+ {
+  "label": "Meta · ExecuTorch",
+  "repo": "pytorch/executorch",
+  "n": 23677
+ },
+ {
+  "label": "Meta · ExecuTorch",
+  "repo": "pytorch/executorch",
+  "n": 23912
+ },
+ {
+  "label": "Tencent · ncnn",
+  "repo": "Tencent/ncnn",
+  "n": 7239
+ },
+ {
+  "label": "Hugging Face · OpenEnv",
+  "repo": "huggingface/OpenEnv",
+  "n": 1441
+ },
+ {
+  "label": "Hugging Face · OpenEnv",
+  "repo": "huggingface/OpenEnv",
+  "n": 1442
+ }
+]
