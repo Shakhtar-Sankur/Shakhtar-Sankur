@@ -42,18 +42,18 @@ for f in FIXES:
     try:
         d = api(f['repo'], f['n'])
         if d.get('merged'):
-            rows.append(dict(f, ok=True, when=day(d['merged_at']), status='MERGED %s' % day(d['merged_at']).strftime('%d %b').upper()))
+            rows.append(dict(f, ok=True, when=day(d['merged_at']), status='MERGED'))
         elif f.get('landed_via'):
             d2 = api(f['repo'], f['landed_via'])
             ok = bool(d2.get('merged'))
             when = day(d2['merged_at']) if ok else day(d['closed_at'] or d['created_at'])
-            rows.append(dict(f, ok=ok, when=when, status=('LANDED #%d · %s' % (f['landed_via'], when.strftime('%d %b').upper())) if ok else 'NOT CONFIRMED'))
+            rows.append(dict(f, ok=ok, when=when, status=('LANDED VIA #%d' % f['landed_via']) if ok else 'NOT CONFIRMED'))
         else:
             rows.append(dict(f, ok=False, when=day(d['created_at']), status='NOT CONFIRMED'))
     except Exception as e:  # GitHub did not answer: keep yesterday's image
         sys.exit('GitHub did not answer for %s#%d: %s' % (f['repo'], f['n'], e))
 
-rows.sort(key=lambda r: (r['when'], r['repo'], r['n']))
+# rows stay in fixes.json order: government and public science, universities, industry (no merge dates shown)
 good = sum(r['ok'] for r in rows)
 now = dt.datetime.now(dt.timezone.utc)
 DATE = now.strftime('%d %b %Y').upper()

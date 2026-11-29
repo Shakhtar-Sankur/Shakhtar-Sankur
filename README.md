@@ -18,8 +18,6 @@
 
 <img src="assets/verify-cable.svg" alt="Verification cable: all 30 pull requests, each confirmed merged by GitHub, re-checked every day by a GitHub Action in this repository" width="100%">
 
-<img src="assets/merge-map-case.svg" alt="Timeline of all 30 fixes at the date GitHub records each merge, in three lanes: government and public science, universities and research, industry" width="100%">
-
 <details>
 <summary><b>Open the case file: all 30 fixes, what was wrong and who merged it</b></summary>
 
