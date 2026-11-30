@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-case.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Verified by NASA and Harvard. 30 fixes merged by the people who lead the projects." width="100%"></a>
+  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-sk31.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Verified by NASA and Harvard. 31 fixes merged by the people who lead the projects." width="100%"></a>
 </p>
 
 # Sankur Kundu. Verified.
 
 - Verified by NASA and Harvard.
 
-- 30 fixes, merged by the people who lead the projects.
+- 31 fixes, merged by the people who lead the projects.
 
 - Correctness first, then speed.
 
@@ -16,10 +16,10 @@
 
 - [the signed original emails.pdf](https://drive.google.com/file/d/1dLeScUyhyjEL-Ipwn6sjNaJUHn1SIhZP/view)
 
-<img src="assets/verify-cable.svg" alt="Verification cable: all 30 pull requests, each confirmed merged by GitHub, re-checked every day by a GitHub Action in this repository" width="100%">
+<img src="assets/verify-cable.svg" alt="Verification cable: all 31 pull requests, each confirmed merged by GitHub, re-checked every day by a GitHub Action in this repository" width="100%">
 
 <details>
-<summary><b>Open the case file: all 30 fixes, what was wrong and who merged it</b></summary>
+<summary><b>Open the case file: all 31 fixes, what was wrong and who merged it</b></summary>
 
 | | Who | What was wrong | Merged by |
 |---|---|---|---|
@@ -32,6 +32,7 @@
 | **6,502 tests pass** | **UK Met Office & Science and Technology Facilities Council (STFC)** · PSyclone | Fortran BIND(C) bindings were dropped and BIND(C) functions crashed it. Both fixed; entry 82 of its changelog. | PSyclone maintainer · Ran the integration tests, approved and merged it. “ITs passed” [#3668](https://github.com/stfc/PSyclone/pull/3668) |
 | **32-bit → 64-bit** | **Barcelona Supercomputing Center** · Autosubmit | Job timestamps overflowed 32-bit PostgreSQL columns and crashed autosubmit run. Invited for the 4.2.0 release and credited in its changelog, then a second fix the maintainer asked for. | Bruno P. Kinoshita · Autosubmit maintainer · merged both. “Thanks (again) @Shakhtar-Sankur !!!” [#3405](https://github.com/BSC-ES/autosubmit/pull/3405) [#3406](https://github.com/BSC-ES/autosubmit/pull/3406) |
 | **offline crash → skipped** | **Estonian Information System Authority** · libdigidocpp | Signing tests crashed without a network connection and are now skipped offline; the Online Certificate Status Protocol (OCSP) time-check notes now match the code. | Raul Metsma · Maintainer · approved both. Merged by Kristel Merilain. “Thanks, both rules now match the code.” [#777](https://github.com/open-eid/libdigidocpp/pull/777) [#775](https://github.com/open-eid/libdigidocpp/pull/775) |
+| **7.76 → 9.50** | **UK Defence Science and Technology Laboratory (Dstl)** · Stone Soup | The GOSPA tracking metric combined its distance and switching terms with an exponent fixed at 2 instead of p, so results were wrong whenever p ≠ 2 (7.76 instead of 9.50 at p = 1). The test now runs p = 1, 2 and 3. | Steven Hiscocks · approved and merged it; James Wright also approved. “Thanks @Shakhtar-Sankur 👍” [#1390](https://github.com/dstl/Stone-Soup/pull/1390) |
 | **−61,489.8 → 0.285** | **gem5** · Simulator of academic and industry chip research | Power-model formulas read 1.8e-09 as 1.8 − 9, with no warning. Fixed the parser and wrote its first unit tests; all 1,092 unit tests pass. | Jason Lowe-Power · Leads gem5 · approved it. Merged by Bobby R. Bruce. [#3762](https://github.com/gem5/gem5/pull/3762) |
 | **0.25× → 0.97–1.02×** | **MIT** · MEEP | Remaining-time estimates fell to a quarter of the real time, on an issue where Prof. Steven G. Johnson asked for a pull request; and an input is no longer silently mutated. | Ardavan Oskooi · MEEP’s original lead developer · merged both. “failing fast and explicitly is strongly preferred” [#3364](https://github.com/NanoComp/meep/pull/3364) [#3363](https://github.com/NanoComp/meep/pull/3363) |
 | **8× too fast → measured** | **Harvard University** · mlsysim | The simulator modelled FP32 work on the NVIDIA T4 about 8× too fast, measured on a real T4. The second merge, after my full lab. | Prof. Vijay Janapa Reddi · Author of the textbook · merged it. [#2192](https://github.com/harvard-edge/cs249r_book/pull/2192) |

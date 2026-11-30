@@ -1,7 +1,10 @@
 name: Verify the case file
 
-# Every morning, ask GitHub about all 30 merged pull requests and redraw the verification cable.
+# Every morning, and whenever the list of fixes changes, ask GitHub about every merged pull request and redraw the verification cable.
 on:
+  push:
+    branches: [main]
+    paths: ['scripts/fixes.json', 'scripts/verify_cable.py']
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
@@ -15,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Ask GitHub about all 30 pull requests
+      - name: Ask GitHub about every pull request in fixes.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/verify_cable.py
@@ -25,5 +28,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/verify-cable.svg
-          git diff --cached --quiet || git commit -m "Verification cable: re-checked all 30 pull requests"
+          git diff --cached --quiet || git commit -m "Verification cable: re-checked every merged pull request"
           git push

@@ -1,6 +1,6 @@
 """Verification cable for the profile README.
 
-Asks GitHub's API about each of the 30 pull requests in fixes.json and draws
+Asks GitHub's API about each pull request in fixes.json and draws
 assets/verify-cable.svg: a typewritten "cable" listing every pull request with its
 merge date, and a stamp with today's date. Run daily by .github/workflows/verify.yml.
 

@@ -60,6 +60,11 @@
   "n": 775
  },
  {
+  "label": "Dstl · Stone Soup",
+  "repo": "dstl/Stone-Soup",
+  "n": 1390
+ },
+ {
   "label": "gem5",
   "repo": "gem5/gem5",
   "n": 3762
