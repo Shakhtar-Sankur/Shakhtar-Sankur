@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-sk31.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Verified by NASA and Harvard. 31 fixes merged by the people who lead the projects." width="100%"></a>
+  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-sk32.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Verified by NASA and Harvard. 32 fixes merged by the people who lead the projects." width="100%"></a>
 </p>
 
 # Sankur Kundu. Verified.
 
 - Verified by NASA and Harvard.
 
-- 31 fixes, merged by the people who lead the projects.
+- 32 fixes, merged by the people who lead the projects.
 
 - Correctness first, then speed.
 
@@ -16,10 +16,10 @@
 
 - [the signed original emails.pdf](https://drive.google.com/file/d/1dLeScUyhyjEL-Ipwn6sjNaJUHn1SIhZP/view)
 
-<img src="assets/verify-cable.svg" alt="Verification cable: all 31 pull requests, each confirmed merged by GitHub, re-checked every day by a GitHub Action in this repository" width="100%">
+<img src="assets/verify-cable.svg" alt="Verification cable: all 32 pull requests, each confirmed merged by GitHub, re-checked every day by a GitHub Action in this repository" width="100%">
 
 <details>
-<summary><b>Open the case file: all 31 fixes, what was wrong and who merged it</b></summary>
+<summary><b>Open the case file: all 32 fixes, what was wrong and who merged it</b></summary>
 
 | | Who | What was wrong | Merged by |
 |---|---|---|---|
@@ -41,6 +41,7 @@
 | **8 baselines fixed** | **JaxMARL** · NeurIPS 2024 | The rollout manager behind 8 Q-learning baselines zeroed the first observation of every new episode. | Alex Rutherford · Lead author · approved and merged it. “Good find!!” [#206](https://github.com/bold-lab-ai/JaxMARL/pull/206) |
 | **crash → whole chars** | **Carnegie Mellon University** · XGrammar | Jump-forward decoding crashed whenever a grammar forced part of a UTF-8 character; it now returns only whole characters. Its maintainer extended the fix to the web bindings. | Linzhang Li · Maintainer · approved and merged it. [#1012](https://github.com/mlc-ai/xgrammar/pull/1012) |
 | **0 → 10** | **Google** · XLA (Accelerated Linear Algebra) | The algebraic simplifier rewrote max(a, clamp(a, x, b)) to clamp(a, x, b) for any bounds. It now rewrites only when a ≤ b is known; all 2,070 simplifier tests pass. | Greg Olechwierowicz · XLA reviewer · landed by Google in XLA’s main branch. “The change in the PR is correct.” [#52906](https://github.com/openxla/xla/pull/52906) |
+| **240 B → 0** | **Intel** · ISA-L (Intelligent Storage Acceleration Library) | On Arm processors with wide SVE vectors, every SVE and SVE2 erasure-coding dot-product kernel read up to 240 bytes past the end of its coefficient table and could crash. It now reads only the 16 bytes it uses; a new test puts the table against a protected page. | LiuQinfei · reviewer · “The kernel fix looks correct.” Committed to ISA-L’s main branch by Tomasz Kantecki of Intel: “this is merged now. thanks” [#479](https://github.com/intel/isa-l/pull/479) · [commit 342676a](https://github.com/intel/isa-l/commit/342676a13c8856084fafc03bad17aa51d5b9676d) |
 | **1,970/2,000 → 0** | **IBM Quantum** · Relay-BP | The decoder gave different answers for the same shot depending on batch order. Its first author chose my fix from the two I proposed. | Tristan Müller · First author of Relay-BP · merged it. “Happy with this, will merge it.” [#49](https://github.com/trmue/relay/pull/49) |
 | **ignored → bit for bit** | **NVIDIA** · Ising-Decoding | Tests and docs ignored the SafeTensors models NVIDIA publishes on Hugging Face; they now load the newest file, bit for bit, and honour the checkpoint setting. | Ivan Basov · Maintainer · approved and merged both. “thank you for the contribution and for working through the review rounds” [#98](https://github.com/NVIDIA/Ising-Decoding/pull/98) [#99](https://github.com/NVIDIA/Ising-Decoding/pull/99) |
 | **2–4 races → 0** | **Apple** · MLX | A data race in the distributed ring backend, the transport that links Macs for multi-machine training. | @zcbenz · MLX maintainer · approved and merged it. [#4737](https://github.com/ml-explore/mlx/pull/4737) |

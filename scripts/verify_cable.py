@@ -25,7 +25,18 @@ CACHE = json.load(open(os.environ['VERIFY_CACHE'])) if os.environ.get('VERIFY_CA
 def api(repo, n):
     if CACHE is not None:
         return CACHE['%s#%d' % (repo, n)]
-    req = urllib.request.Request('https://api.github.com/repos/%s/pulls/%d' % (repo, n),
+    return get('https://api.github.com/repos/%s/pulls/%d' % (repo, n))
+
+
+def in_branch(repo, sha, branch):
+    """True when commit sha is part of branch: GitHub's compare of sha...branch is 'ahead' or 'identical'."""
+    if CACHE is not None:
+        return CACHE['%s@%s' % (repo, sha)]
+    return get('https://api.github.com/repos/%s/compare/%s...%s' % (repo, sha, branch)).get('status') in ('ahead', 'identical')
+
+
+def get(url):
+    req = urllib.request.Request(url,
                                  headers={'Accept': 'application/vnd.github+json', 'User-Agent': 'profile-verify-cable'})
     if TOKEN:
         req.add_header('Authorization', 'Bearer ' + TOKEN)
@@ -43,6 +54,10 @@ for f in FIXES:
         d = api(f['repo'], f['n'])
         if d.get('merged'):
             rows.append(dict(f, ok=True, when=day(d['merged_at']), status='MERGED'))
+        elif f.get('landed_commit'):
+            ok = in_branch(f['repo'], f['landed_commit'], f.get('branch', 'main'))
+            rows.append(dict(f, ok=ok, when=day(d['closed_at'] or d['created_at']),
+                             status=('IN %s @%s' % (f.get('branch', 'main').upper(), f['landed_commit'][:7])) if ok else 'NOT CONFIRMED'))
         elif f.get('landed_via'):
             d2 = api(f['repo'], f['landed_via'])
             ok = bool(d2.get('merged'))

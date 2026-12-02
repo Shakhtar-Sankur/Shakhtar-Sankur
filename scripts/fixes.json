@@ -111,6 +111,13 @@
   "landed_via": 53124
  },
  {
+  "label": "Intel · ISA-L",
+  "repo": "intel/isa-l",
+  "n": 479,
+  "landed_commit": "342676a13c8856084fafc03bad17aa51d5b9676d",
+  "branch": "master"
+ },
+ {
   "label": "IBM Quantum · Relay-BP",
   "repo": "trmue/relay",
   "n": 49
