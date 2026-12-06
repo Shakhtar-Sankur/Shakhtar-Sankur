@@ -54,8 +54,8 @@
 
 ### আমার কলকাতা · For my city
 
-<a href="https://shakhtar-sankur.github.io/kolkata-ward-map/"><img src="https://shakhtar-sankur.github.io/kolkata-ward-map/share.jpg" alt="Kolkata Ward Map: all 144 wards of Kolkata on one map, in English and Bengali" width="100%"></a>
+<a href="https://shakhtar-sankur.github.io/Mohanagar/"><img src="https://shakhtar-sankur.github.io/Mohanagar/share.jpg" alt="Mohanagar: Kolkata's buildings in 3D, an open digital twin of the city" width="100%"></a>
 
-**[Kolkata Ward Map](https://shakhtar-sankur.github.io/kolkata-ward-map/)** · a free, open map of all 144 wards of the Kolkata Municipal Corporation, in English and Bengali: find any ward by address, place, PIN code, police station or constituency. With a Ward Tracer that maps the 209 wards notified in September 2026 against the official text, on real streets. [Source](https://github.com/Shakhtar-Sankur/kolkata-ward-map) · open data · no ads, no tracking.
+**[Mohanagar · মহানগর](https://shakhtar-sankur.github.io/Mohanagar/)** · an open digital twin of Kolkata: 3,40,581 buildings and all 144 wards in 3D, in English and Bengali. **Fire Reach** measures the clear width of every lane (GPU ray-casting, checked against exact CPU maths) and shows which buildings a fire engine, a small tender or a fire bike cannot get near. **Wards** finds any ward by address, place, PIN code, police station or constituency, with a Ward Tracer that maps the 209 wards notified in September 2026 against the official text, on real streets. [Source](https://github.com/Shakhtar-Sankur/Mohanagar) · open data · no ads, no tracking.
 
 <sub><a href="https://shakhtar-sankur.github.io">shakhtar-sankur.github.io</a> · <a href="https://www.linkedin.com/in/sankur-kundu">linkedin.com/in/sankur-kundu</a> · <a href="mailto:sankur.kundu.tw@gmail.com">sankur.kundu.tw@gmail.com</a></sub>
