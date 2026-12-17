@@ -58,4 +58,10 @@
 
 **[Mohanagar · মহানগর](https://shakhtar-sankur.github.io/Mohanagar/)** · an open digital twin of Kolkata: 3,40,581 buildings and all 144 wards in 3D, in English and Bengali. **Fire Reach** measures the clear width of every lane (GPU ray-casting, checked against exact CPU maths) and shows which buildings a fire engine, a small tender or a fire bike cannot get near. **Wards** finds any ward by address, place, PIN code, police station or constituency, with a Ward Tracer that maps the 209 wards notified in September 2026 against the official text, on real streets. [Source](https://github.com/Shakhtar-Sankur/Mohanagar) · open data · no ads, no tracking.
 
+### [Gigzen](https://shakhtar-sankur.github.io/gigzen/) · Co-founder & founding engineer
+
+- **[Gigzen Mobility](https://shakhtar-sankur.github.io/gigzen/waggle.html)** · Waggle, three Android delivery apps on one PostgreSQL backend: 53 tables, 154 SQL functions. Its access rules blocked [150 of 150 attacks](https://shakhtar-sankur.github.io/gigzen/test-report.html).
+- **[Gigzen Labs](https://shakhtar-sankur.github.io/populace/)** · Populace, an open-source simulated-user tester ([npm](https://www.npmjs.com/package/@gigzen/populace), 1,737 downloads in 2026): 3.17 million API calls in one day with zero failures.
+- **[Gigzen Civic](https://shakhtar-sankur.github.io/gigzen/civic.html)** · Mohanagar and five more open Kolkata tools (flood depth, waterlogging, ground motion, old city maps, Puja pandals in 3D) as planning tools for cities and states: public code, each tested against independent records.
+
 <sub><a href="https://shakhtar-sankur.github.io">shakhtar-sankur.github.io</a> · <a href="https://www.linkedin.com/in/sankur-kundu">linkedin.com/in/sankur-kundu</a> · <a href="mailto:sankur.kundu.tw@gmail.com">sankur.kundu.tw@gmail.com</a></sub>
