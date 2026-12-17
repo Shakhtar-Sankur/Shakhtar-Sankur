@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-sk33.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Verified by NASA and Harvard. 33 fixes merged by the people who lead the projects." width="100%"></a>
+  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-sk34.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Verified by NASA and Harvard. 34 fixes merged by the people who lead the projects, including the US National Security Agency." width="100%"></a>
 </p>
 
 # Sankur Kundu. Verified.
 
 - Verified by NASA and Harvard.
 
-- 33 fixes, merged by the people who lead the projects, including NASA’s Jet Propulsion Laboratory.
+- **34 fixes**, merged by the people who lead the projects, including **NASA’s Jet Propulsion Laboratory** and the **US National Security Agency**: my C++17 demangler fix is now in the NSA’s Ghidra, merged into master.
 
 - Correctness first, then speed.
 
@@ -16,14 +16,15 @@
 
 - [the signed original emails.pdf](https://drive.google.com/file/d/1dLeScUyhyjEL-Ipwn6sjNaJUHn1SIhZP/view)
 
-<img src="assets/verify-cable.svg" alt="Verification cable: all 33 pull requests, each confirmed merged by GitHub, re-checked every day by a GitHub Action in this repository" width="100%">
+<img src="assets/verify-cable.svg" alt="Verification cable: all 34 pull requests, each confirmed merged by GitHub, re-checked every day by a GitHub Action in this repository" width="100%">
 
 <details>
-<summary><b>Open the case file: all 33 fixes, what was wrong and who merged it</b></summary>
+<summary><b>Open the case file: all 34 fixes, what was wrong and who merged it</b></summary>
 
 | | Who | What was wrong | Merged by |
 |---|---|---|---|
 | **0 → every connection** | **NASA Jet Propulsion Laboratory** · FPP (F Prime Prime) | A topology connection in FPP, the modelling language of the F´ (F Prime) flight software framework, could not carry its own annotation. On an issue its maintainers assigned to me, I added annotations on individual connections through the compiler (15 files), updated 8 test outputs, and wrote section 14.2.1 of the language specification and the User’s Guide. | Rob Bocchino · NASA JPL · started FPP in 2019 and wrote 5,036 of its 6,636 commits · asked for the documentation, then approved and merged it: “Looks good!” Andrei Tumbar of NASA JPL also approved. [#1190](https://github.com/nasa/fpp/pull/1190) |
+| **mangled → name&lt;0&gt;** | **US National Security Agency** · Ghidra | Microsoft C++ symbols for C++17 `template<auto>` arguments (`$M`) failed to demangle, so they stayed mangled in Ghidra’s listing; they now read, for example, `name<0>(void)`. At the reviewer’s request the tests are two original cases, kept clear of LLVM licensing. | ghizard · Ghidra team · asked for the tests, then approved it. Merged into master by Ryan Kurtz. [#10255](https://github.com/NationalSecurityAgency/ghidra/pull/10255) |
 | **crash → 84/84** | **European Space Agency** · pagmo2 | Monotonic basin hopping crashed whenever its inner optimiser left the bounds, a bug open since May 2024. It now perturbs around the nearest point inside them. | Dario Izzo · Co-author of pagmo2 · merged it the day I opened it. [#660](https://github.com/esa/pagmo2/pull/660) |
 | **1,808 tests pass** | **ITER Organization** · IMAS-Python | imas convert now takes a list of IDSs (Interface Data Structures) and occurrences and stops before writing if one is missing; a second fix pins the data-dictionary version the tests need. | Olivier Hoenen · ITER · assigned me the issue, approved and merged both. “Looks good to me now.” [#152](https://github.com/iterorganization/IMAS-Python/pull/152) [#151](https://github.com/iterorganization/IMAS-Python/pull/151) |
 | **dy=3: 1 → 1.5** | **US National Institute of Standards and Technology (NIST)** · FiPy | With integer grid spacing, Grid2D truncated the distances from boundary faces to their cells. They are now computed in float64, as the reviewer asked. | Jonathan Guyer · NIST · one of FiPy’s authors · merged it. [#1243](https://github.com/usnistgov/fipy/pull/1243) |

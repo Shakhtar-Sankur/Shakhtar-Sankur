@@ -5,6 +5,11 @@
   "n": 1190
  },
  {
+  "label": "NSA · Ghidra",
+  "repo": "NationalSecurityAgency/ghidra",
+  "n": 10255
+ },
+ {
   "label": "ESA · pagmo2",
   "repo": "esa/pagmo2",
   "n": 660
