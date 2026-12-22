@@ -15,6 +15,11 @@
   "n": 660
  },
  {
+  "label": "ESA · torchquad",
+  "repo": "esa/torchquad",
+  "n": 283
+ },
+ {
   "label": "ITER · IMAS-Python",
   "repo": "iterorganization/IMAS-Python",
   "n": 152
