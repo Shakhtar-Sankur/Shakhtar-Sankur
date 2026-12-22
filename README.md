@@ -1,10 +1,12 @@
 <p align="center">
-  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-sk35.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Verified by NASA and Harvard. 35 fixes merged by the people who lead the projects, including the US National Security Agency." width="100%"></a>
+  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-sk35.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Checked by NASA’s CARA team. Contributor to Harvard’s Machine Learning Systems textbook. 35 fixes merged by the people who lead the projects, including the US National Security Agency." width="100%"></a>
 </p>
 
-# Sankur Kundu. Verified.
+# Sankur Kundu. On the record.
 
-- Verified by NASA and Harvard.
+- Checked by NASA’s CARA team: my reproduction of its collision probabilities is “fully consistent with what we see in CARA operations.”
+
+- Contributor to Harvard’s *Machine Learning Systems* textbook: Prof. Vijay Janapa Reddi merged my lab, reran it (“every result in your table reproduces”) and listed me among its contributors.
 
 - **35 fixes**, merged by the people who lead the projects, including **NASA’s Jet Propulsion Laboratory** and the **US National Security Agency**: my C++17 demangler fix is now in the NSA’s Ghidra, merged into master.
 
