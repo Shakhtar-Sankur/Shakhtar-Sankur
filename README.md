@@ -56,6 +56,13 @@
 
 </details>
 
+### [Strovia Group](https://shakhtar-sankur.github.io/strovia/) · Founder
+
+An engineering and construction company in Bhubaneswar (Strovia Infrastructure Private Limited, in formation): ward studies, design and estimates, building, and later public works. [Company profile (PDF)](https://shakhtar-sankur.github.io/strovia/Strovia-Group-Company-Profile.pdf).
+
+- **[Ward 53 report](https://shakhtar-sankur.github.io/strovia/Strovia-Ward-53-Bapuji-Nagar-Report.pdf)** · Bapuji Nagar, Bhubaneswar: 2,291 buildings measured from satellite and map data, 152 new or grown since 2016, 19.1 km of lanes.
+- **[Odisha Cyclone Twin](https://shakhtar-sankur.github.io/strovia/Strovia-Odisha-Cyclone-Twin-Phases-1-3.pdf)** · Cyclone Fani replayed over 342,317 buildings: 174 km/h at Puri town against IMD's 175–185 km/h, district rank match 0.86. Its blind test on a second storm failed, and the report says so.
+
 ### [Gigzen](https://shakhtar-sankur.github.io/gigzen/) · Co-founder & founding engineer
 
 - **[Gigzen Mobility](https://shakhtar-sankur.github.io/gigzen/waggle.html)** · Waggle, three Android delivery apps on one PostgreSQL backend: 53 tables, 154 SQL functions. Its access rules blocked [150 of 150 attacks](https://shakhtar-sankur.github.io/gigzen/test-report.html).
