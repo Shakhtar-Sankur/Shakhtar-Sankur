@@ -56,21 +56,22 @@
 
 </details>
 
+### Built from scratch: quantum hardware and trusted photos
+
+- **[Qubit Foundry](https://github.com/Shakhtar-Sankur/qubit-foundry)** · design tool for silicon quantum-dot qubits, from nanoscale gate layout to qubit numbers. From a published Princeton device's layout alone, with nothing fitted, it predicts the charging energy (**7.9 meV**; measured 7.6–7.9) and plunger lever arm (**0.067 meV/mV**; measured 0.067). Tunnel coupling within **0.1%** of the exact double-well result, two-electron exchange by exact diagonalisation, and how atomic steps at the silicon surface cut the valley splitting; every part tested against an exact answer.
+- **[Provena](https://github.com/Shakhtar-Sankur/provena)** · photos that prove they are unchanged. The phone seals each photo at capture with a key that never leaves its secure hardware (Android Keystore, StrongBox), time-stamps it through an independent authority (RFC 3161) and proves the key is genuine with Google key attestation. Photos carry **C2PA Content Credentials** written by my own encoder, which the official C2PA library validates in CI. [Web app live](https://shakhtar-sankur.github.io/provena/), Android app tested on an emulator in CI, every forgery attempt in the test suite caught.
+
 ### Verifying the software governments and scientists rely on
 
-- **[Symmetry Hunter](https://github.com/Shakhtar-Sankur/symmetry-hunter)** · checks LAMMPS, GROMACS, OpenMM and PySCF against rules physics guarantees on 2,000+ random systems, every night. Found new bugs in **GROMACS** (wrong Ewald energies in tilted boxes), **LAMMPS** and **PySCF**, all reported upstream, two with tested fixes.
+- **[Symmetry Hunter](https://github.com/Shakhtar-Sankur/symmetry-hunter)** · checks LAMMPS, GROMACS, OpenMM, PySCF, USGS MODFLOW 6 and EPA SWMM against rules physics guarantees on 2,000+ random systems every night, with a [signed certificate](https://shakhtar-sankur.github.io/symmetry-hunter/certificates/) for each code. Found new bugs in **GROMACS** (wrong Ewald energies in tilted boxes), **LAMMPS** and **PySCF**, all reported upstream, two with tested fixes. [Technical report](https://shakhtar-sankur.github.io/symmetry-hunter/report/).
 - **[Simulation certification](https://github.com/Shakhtar-Sankur/simulation-certification)** · USGS **MODFLOW 6** passes 299 random groundwater models to 1e-11. EPA **SWMM 5** has 3 defects, each with a tested fix: a buffer overflow on the input path, rounded unit constants that make metric and US runs differ by up to 3.3%, and a tolerance that lets input order change flows by 0.67%. Reported to EPA: [#253](https://github.com/USEPA/Stormwater-Management-Model/issues/253), [#254](https://github.com/USEPA/Stormwater-Management-Model/issues/254), [#255](https://github.com/USEPA/Stormwater-Management-Model/issues/255). [Report (PDF)](https://github.com/Shakhtar-Sankur/simulation-certification/blob/main/report/Certification-MODFLOW-SWMM.pdf)
 - **[Satellite Evidence Seal](https://github.com/Shakhtar-Sankur/satellite-evidence-seal)** · a ground-motion result anyone can re-derive byte for byte from NASA's OPERA archive, signed and tamper-evident. Houston: 160 products, verified on two setups, 9 of 9 tamper cases caught.
 - **[exactsar](https://github.com/Shakhtar-Sankur/exactsar)** · integer-only InSAR: the same SHA-256 for 11 city datasets in all 8 environments, where floating point gives 4 different answers.
 - **[Snakebite decision support](https://github.com/Shakhtar-Sankur/snakebite-decision-support)** · research prototype (not for clinical use): which snake is likely from findings and time since bite; true snake in the top two in 11 of 12 held-out case reports.
 
-### [Strovia Group](https://shakhtar-sankur.github.io/strovia/) · Founder
+### Infrastructure and hazard modelling
 
-An engineering and construction company in Bhubaneswar (Strovia Infrastructure Private Limited, in formation): ward studies, design and estimates, building, and later public works. [Company profile (PDF)](https://shakhtar-sankur.github.io/strovia/Strovia-Group-Company-Profile.pdf).
-
-- **[Ward 53 report](https://shakhtar-sankur.github.io/strovia/Strovia-Ward-53-Bapuji-Nagar-Report.pdf)** · Bapuji Nagar, Bhubaneswar: 2,291 buildings measured from satellite and map data, 152 new or grown since 2016, 19.1 km of lanes.
 - **[Structural Watch](https://github.com/Shakhtar-Sankur/structural-watch)** · satellite radar over 5 Indian cities: 15,043 of 725,194 buildings on ground sinking over 10 mm/yr; Delhi's Kapashera sinking 53 mm/yr; no mapped bridge or flyover near the AASHTO limit. Open data per city. Also **[Twin-Point](https://github.com/Shakhtar-Sankur/twin-point)**, an open-design self-checking radar reflector, and a pre-registered **[Bowbazar tunnel test](https://github.com/Shakhtar-Sankur/metro-tunnel-insar)**.
-- **[Odisha Cyclone Twin](https://shakhtar-sankur.github.io/strovia/Strovia-Odisha-Cyclone-Twin-Phases-1-3.pdf)** · Cyclone Fani replayed over 342,317 buildings: 174 km/h at Puri town against IMD's 175–185 km/h, district rank match 0.86. Its blind test on a second storm failed, and the report says so.
 
 ### [Gigzen](https://shakhtar-sankur.github.io/gigzen/) · Co-founder & founding engineer
 
