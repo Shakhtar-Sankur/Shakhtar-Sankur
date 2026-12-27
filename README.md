@@ -76,7 +76,7 @@
 
 ### Infrastructure and hazard modelling
 
-- **[Structural Watch](https://github.com/Shakhtar-Sankur/structural-watch)** · satellite radar over 5 Indian cities: 15,043 of 725,194 buildings on ground sinking over 10 mm/yr; Delhi's Kapashera sinking 53 mm/yr; no mapped bridge or flyover near the AASHTO limit. Open data per city. Also **[Twin-Point](https://github.com/Shakhtar-Sankur/twin-point)**, an open-design self-checking radar reflector, and a pre-registered **[Bowbazar tunnel test](https://github.com/Shakhtar-Sankur/metro-tunnel-insar)**.
+- **[Structural Watch](https://github.com/Shakhtar-Sankur/structural-watch)** · satellite radar over 6 Indian cities: 1,176,490 buildings screened, 15,043 of the 964,089 with a reliable reading on ground sinking over 10 mm/yr; Delhi's Kapashera sinking 53 mm/yr; no mapped bridge or flyover near the AASHTO limit. Open data per city. Also **[Twin-Point](https://github.com/Shakhtar-Sankur/twin-point)**, an open-design self-checking radar reflector, and a pre-registered **[Bowbazar tunnel test](https://github.com/Shakhtar-Sankur/metro-tunnel-insar)**.
 
 ### [Gigzen](https://shakhtar-sankur.github.io/gigzen/) · Co-founder & founding engineer
 
