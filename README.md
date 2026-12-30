@@ -1,10 +1,20 @@
-<p align="center">
-  <a href="https://shakhtar-sankur.github.io"><img src="assets/banner-sk37.svg" alt="Case file: Sankur Kundu, machine learning systems engineer. Checked by NASA’s CARA team. Contributor to Harvard’s Machine Learning Systems textbook. 37 contributions merged by the people who lead the projects, including the US National Security Agency." width="100%"></a>
-</p>
+<a href="https://shakhtar-sankur.github.io"><img src="assets/banner.jpg" alt="Sankur Kundu. I find the errors hidden in the software the world relies on, and I help the people who run it put them right. Behind the name, the Earth with 17,038 satellites at their real positions." width="100%"></a>
 
-# Sankur Kundu. On the record.
+### 37 contributions, reviewed and merged into the software of NASA, the US National Security Agency, Google, Intel, NVIDIA, Apple, Meta, IBM Quantum, the European Space Agency, ITER, Harvard, MIT, Oxford, Los Alamos and others.
 
-**I find the errors hidden in software the world runs on, and I prove every one:** 11 new defects in 9 major codes so far, all reported to the teams that run them.
+**[Website](https://shakhtar-sankur.github.io)** · **[Full record](https://shakhtar-sankur.github.io/record.html)** · **[Every claim, with its proof](https://shakhtar-sankur.github.io/evidence/)** · **[CV](https://shakhtar-sankur.github.io/Sankur-Kundu-CV.pdf)** · **[Original emails](https://drive.google.com/file/d/1dLeScUyhyjEL-Ipwn6sjNaJUHn1SIhZP/view)**
+
+<br>
+
+> *“…your sampling space results indeed appear to be fully consistent with what we see in CARA operations.”*
+>
+> **Eliot Toumey**, Analysis Team Lead, NASA Conjunction Assessment Risk Analysis
+
+> *“I reran the experiments module and every result in your table reproduces.”*
+>
+> **Prof. Vijay Janapa Reddi**, Harvard University, on [my lab in his textbook](https://github.com/harvard-edge/cs249r_book/pull/2175)
+
+<br>
 
 | 37 | 11 | 1.6 million | 531 million |
 |:---:|:---:|:---:|:---:|
@@ -12,24 +22,33 @@
 | **53 / 53** | **610,064** | **1.00–1.04×** | **964,089** |
 | NASA CARA collision cases matched, 15–19× faster per core | simulated crashes survived by my database, zero safety violations | level with NVIDIA cuBLAS, from a compiler I wrote (T4) | buildings measured by satellite radar in 6 Indian cities |
 
-- Checked by NASA’s CARA team: my reproduction of its collision probabilities is “fully consistent with what we see in CARA operations.”
+<br>
 
-- Contributor to Harvard’s *Machine Learning Systems* textbook: Prof. Vijay Janapa Reddi merged my lab, reran it (“every result in your table reproduces”) and listed me among its contributors.
+<a href="https://shakhtar-sankur.github.io/record.html#merged"><img src="assets/verify-cable.svg" alt="All 37 contributions, each confirmed merged by GitHub and checked again every day" width="100%"></a>
 
-- **37 contributions**, merged by the people who lead the projects, including **NASA’s Jet Propulsion Laboratory** and the **US National Security Agency**: my C++17 demangler fix is now in the NSA’s Ghidra, merged into master.
+## Selected work
 
-- Correctness first, then speed.
+**[Runtime Auditor](https://github.com/Shakhtar-Sankur/runtime-auditor)** checks the AI engines of Google, Apple, Meta and Microsoft against exact answers. It caught Google’s LiteRT silently returning 0 where the right average is 16,384. [Google is investigating.](https://github.com/google-ai-edge/LiteRT/issues/13504)
 
-- Every number public. Every claim one click from its proof.
+**[Symmetry Hunter](https://github.com/Shakhtar-Sankur/symmetry-hunter)** tests six science codes against the laws of physics every night. It has found new errors in GROMACS, LAMMPS and PySCF.
 
-- Status: active. Clearance: public record.
+**[tessel](https://github.com/Shakhtar-Sankur/tessel)** is a GPU compiler written from scratch in Rust. Its matrix multiply runs level with NVIDIA’s own cuBLAS on a T4.
 
-- [the signed original emails.pdf](https://drive.google.com/file/d/1dLeScUyhyjEL-Ipwn6sjNaJUHn1SIhZP/view)
+**[quorumdb](https://github.com/Shakhtar-Sankur/quorumdb)** is a distributed SQL database written from the storage engine up. It has survived 610,064 simulated crashes without one safety violation.
 
-<img src="assets/verify-cable.svg" alt="Verification cable: all 37 pull requests, each confirmed merged by GitHub, re-checked every day by a GitHub Action in this repository" width="100%">
+**[Structural Watch](https://github.com/Shakhtar-Sankur/structural-watch)** screened 1,176,490 buildings in six Indian cities from space, and found 15,043 on ground sinking faster than 10 mm a year.
+
+## [Gigzen](https://shakhtar-sankur.github.io/gigzen/)
+
+Co-founder and founding engineer. Three divisions: **[Mobility](https://shakhtar-sankur.github.io/gigzen-mobility/)**, delivery for neighbourhood shops · **[Labs](https://shakhtar-sankur.github.io/populace/)**, software tested by simulated people · **[Civic](https://shakhtar-sankur.github.io/gigzen-civic/)**, open technology for cities.
+
+<a href="https://shakhtar-sankur.github.io/Mohanagar/"><img src="https://shakhtar-sankur.github.io/Mohanagar/share.jpg" alt="Mohanagar, Gigzen Civic’s open 3D model of Kolkata with 340,581 buildings" width="100%"></a>
+
+## The details
 
 <details>
-<summary><b>Open the case file: all 37 contributions, what was wrong and who merged it</b></summary>
+<summary><b>All 37 contributions: what was wrong, and who merged the fix</b></summary>
+<br>
 
 | | Who | What was wrong | Merged by |
 |---|---|---|---|
@@ -66,6 +85,10 @@
 
 </details>
 
+<details>
+<summary><b>Finding and verifying: AI engines, robot simulators, science and government software</b></summary>
+<br>
+
 ### Finding errors in AI engines and robot simulators
 
 - **[Runtime Auditor](https://github.com/Shakhtar-Sankur/runtime-auditor)** · 1.6 million results from the engines that run AI on phones and laptops (Google **LiteRT**, Apple **MLX**, Meta **ExecuTorch**, Microsoft **ONNX Runtime**), checked against exact answers. Caught LiteRT, which runs on billions of devices, silently returning 0 where the right average is 16,384 on large 16-bit inputs, and proved the same overflow damages real photos in two published AI models ([the test](https://github.com/Shakhtar-Sankur/runtime-auditor/tree/main/findings/litert-int16-accumulator)). [Google is investigating](https://github.com/google-ai-edge/LiteRT/issues/13504). Also found one integer division that crashes ONNX Runtime ([reported](https://github.com/microsoft/onnxruntime/issues/34947)).
@@ -79,6 +102,12 @@
 - **[exactsar](https://github.com/Shakhtar-Sankur/exactsar)** · integer-only InSAR: the same SHA-256 for 11 city datasets in all 8 environments, where floating point gives 4 different answers.
 - **[Snakebite decision support](https://github.com/Shakhtar-Sankur/snakebite-decision-support)** · research prototype (not for clinical use): which snake is likely from findings and time since bite; true snake in the top two in 11 of 12 held-out case reports.
 
+</details>
+
+<details>
+<summary><b>Built from scratch: GPU, AI, databases, quantum hardware and trusted photos</b></summary>
+<br>
+
 ### Built from scratch: GPU, AI and database systems
 
 - **[tessel](https://github.com/Shakhtar-Sankur/tessel)** · a GPU compiler written in Rust that stands level with NVIDIA's own cuBLAS on matrix multiply (**1.00–1.04×** on a T4) and runs attention 1.3–1.9× faster than PyTorch. The LLM engine built on it matches vLLM token for token at 1.05× its throughput.
@@ -90,6 +119,12 @@
 
 - **[Qubit Foundry](https://github.com/Shakhtar-Sankur/qubit-foundry)** · design tool for silicon quantum-dot qubits, from nanoscale gate layout to qubit numbers. From a published Princeton device's layout alone, with nothing fitted, it predicts the charging energy (**7.9 meV**; measured 7.6–7.9) and plunger lever arm (**0.067 meV/mV**; measured 0.067). Tunnel coupling within **0.1%** of the exact double-well result, two-electron exchange by exact diagonalisation, and how atomic steps at the silicon surface cut the valley splitting; every part tested against an exact answer.
 - **[Provena](https://github.com/Shakhtar-Sankur/provena)** · photos that prove they are unchanged. The phone seals each photo at capture with a key that never leaves its secure hardware (Android Keystore, StrongBox), time-stamps it through an independent authority (RFC 3161) and proves the key is genuine with Google key attestation. Photos carry **C2PA Content Credentials** written by my own encoder, which the official C2PA library validates in CI. [Web app live](https://shakhtar-sankur.github.io/provena/), Android app tested on an emulator in CI, every forgery attempt in the test suite caught.
+
+</details>
+
+<details>
+<summary><b>Cities and infrastructure: satellite measurements and every Gigzen project</b></summary>
+<br>
 
 ### Infrastructure and hazard modelling
 
@@ -104,8 +139,12 @@
 
 <a href="https://shakhtar-sankur.github.io/Mohanagar/"><img src="https://shakhtar-sankur.github.io/Mohanagar/share.jpg" alt="Mohanagar: Kolkata's buildings in 3D, an open digital twin of the city" width="100%"></a>
 
-**[Mohanagar · মহানগর](https://shakhtar-sankur.github.io/Mohanagar/)** · a Gigzen Civic project: an open digital twin of Kolkata: 3,40,581 buildings and all 144 wards in 3D, in English and Bengali. **Fire Reach** measures the clear width of every lane (GPU ray-casting, checked against exact CPU maths) and shows which buildings a fire engine, a small tender or a fire bike cannot get near. **Wards** finds any ward by address, place, PIN code, police station or constituency, with a Ward Tracer that maps the 209 newly notified wards against the official text, on real streets. [Source](https://github.com/Shakhtar-Sankur/Mohanagar) · open data · no ads, no tracking.
+**[Mohanagar · মহানগর](https://shakhtar-sankur.github.io/Mohanagar/)** · a Gigzen Civic project: an open digital twin of Kolkata: 340,581 buildings and all 144 wards in 3D, in English and Bengali. **Fire Reach** measures the clear width of every lane (GPU ray-casting, checked against exact CPU maths) and shows which buildings a fire engine, a small tender or a fire bike cannot get near. **Wards** finds any ward by address, place, PIN code, police station or constituency, with a Ward Tracer that maps the 209 newly notified wards against the official text, on real streets. [Source](https://github.com/Shakhtar-Sankur/Mohanagar) · open data · no ads, no tracking.
 
 Also from Gigzen Civic: **[Surakkha](https://github.com/Shakhtar-Sankur/Surakkha)** (flood depth) · **[Jol Jomeche](https://github.com/Shakhtar-Sankur/Jol-Jomeche)** (waterlogging) · **[Abanamon](https://github.com/Shakhtar-Sankur/Abanamon)** (ground motion) · **[Sekaler Kolkata](https://shakhtar-sankur.github.io/Sekaler-Kolkata/)** (old city maps) · **[Thakur Dekha](https://shakhtar-sankur.github.io/Thakur-Dekha/)** (Puja pandals in 3D). Planning tools for cities and states, not official forecasts: public code, each tested against independent records.
 
-<sub><a href="https://shakhtar-sankur.github.io">shakhtar-sankur.github.io</a> · <a href="https://www.linkedin.com/in/sankur-kundu">linkedin.com/in/sankur-kundu</a> · <a href="mailto:sankur.kundu.tw@gmail.com">sankur.kundu.tw@gmail.com</a></sub>
+</details>
+
+<br>
+
+**[shakhtar-sankur.github.io](https://shakhtar-sankur.github.io)** · **[LinkedIn](https://www.linkedin.com/in/sankur-kundu)** · **[sankur.kundu.tw@gmail.com](mailto:sankur.kundu.tw@gmail.com)** · Kolkata, India

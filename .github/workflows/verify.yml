@@ -1,6 +1,6 @@
-name: Verify the case file
+name: Check every merged contribution
 
-# Every morning, and whenever the list of fixes changes, ask GitHub about every merged pull request and redraw the verification cable.
+# Every morning, and whenever the list of fixes changes, ask GitHub about every merged pull request and redraw the picture on the profile.
 on:
   push:
     branches: [main]
@@ -23,10 +23,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/verify_cable.py
 
-      - name: Save the new cable
+      - name: Save the new picture
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/verify-cable.svg
-          git diff --cached --quiet || git commit -m "Verification cable: re-checked every merged pull request"
+          git diff --cached --quiet || git commit -m "Daily check: re-checked every merged pull request"
           git push
