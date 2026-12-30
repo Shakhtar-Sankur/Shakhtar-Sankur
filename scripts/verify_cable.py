@@ -93,7 +93,7 @@ for k, col in enumerate([c['navy'], c['red'], c['navy']]):
     x = k * (seg + 3)
     o.append(f'<rect x="{x:.1f}" y="0" width="{seg:.1f}" height="7" fill="{col}"/><rect x="{x:.1f}" y="{H - 7}" width="{seg:.1f}" height="7" fill="{col}"/>')
 o.append(f'<rect x="16" y="20" width="{W - 32}" height="{H - 40}" rx="8" fill="none" stroke="{c["gold"]}" stroke-width="1.2"/><rect x="21" y="25" width="{W - 42}" height="{H - 50}" rx="5" fill="none" stroke="{c["gold"]}" stroke-width=".6"/>')
-o.append(f'<text x="56" y="60" class="c" font-size="13" letter-spacing="2.4"><tspan fill="{c["red"]}">CASE FILE SK-30</tspan><tspan fill="{c["ink2"]}"> · VERIFICATION CABLE · {DATE}</tspan></text>')
+o.append(f'<text x="56" y="60" class="c" font-size="13" letter-spacing="2.4"><tspan fill="{c["red"]}">CASE FILE SK-{len(rows)}</tspan><tspan fill="{c["ink2"]}"> · VERIFICATION CABLE · {DATE}</tspan></text>')
 o.append(f'<text x="{W - 56}" y="62" text-anchor="end" class="b" font-size="24" fill="{c["navy"]}">Re-checked by GitHub, every day</text>')
 o.append(f'<text x="56" y="90" class="c" font-size="13" letter-spacing="1.2" fill="{c["ink"]}" clip-path="url(#type)">&gt; GET api.github.com · {len(rows)} PULL REQUESTS · EACH ONE ANSWERED LIVE ▌</text>')
 o.append(f'<line x1="56" x2="{W - 56}" y1="108" y2="108" stroke="{c["navy"]}"/><line x1="56" x2="{W - 56}" y1="112" y2="112" stroke="{c["navy"]}"/>')

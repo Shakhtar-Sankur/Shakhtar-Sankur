@@ -50,6 +50,11 @@
   "n": 7375
  },
  {
+  "label": "Unidata · netCDF-C",
+  "repo": "Unidata/netcdf-c",
+  "n": 3501
+ },
+ {
   "label": "Met Office · PSyclone",
   "repo": "stfc/PSyclone",
   "n": 3668
@@ -93,6 +98,11 @@
   "label": "MIT · MEEP",
   "repo": "NanoComp/meep",
   "n": 3363
+ },
+ {
+  "label": "Harvard · ML Systems lab",
+  "repo": "harvard-edge/cs249r_book",
+  "n": 2175
  },
  {
   "label": "Harvard · mlsysim",
