@@ -16,15 +16,20 @@
 
 <br>
 
-| 37 | 11 | 1.6 million | 531 million |
-|:---:|:---:|:---:|:---:|
-| contributions merged: NASA JPL, NSA, Google, Intel, NVIDIA, Apple, Meta, ESA | new defects found by my own tools in 9 major codes | results checked in AI engines from Google, Apple, Meta and Microsoft | pairs of objects in orbit checked in 28 seconds on one GPU |
-| **53 / 53** | **610,064** | **1.00–1.04×** | **964,089** |
-| NASA CARA collision cases matched, 15–19× faster per core | simulated crashes survived by my database, zero safety violations | level with NVIDIA cuBLAS, from a compiler I wrote (T4) | buildings measured by satellite radar in 6 Indian cities |
+| | |
+|---:|:---|
+| **37** | contributions merged: NASA JPL, NSA, Google, Intel, NVIDIA, Apple, Meta, ESA and others |
+| **11** | new defects found by my own tools in 9 major codes |
+| **1.6 million** | results checked in AI engines from Google, Apple, Meta and Microsoft |
+| **53 / 53** | NASA CARA collision cases matched, 15–19× faster per core |
+| **531 million** | pairs of objects in orbit checked in 28 seconds on one GPU |
+| **610,064** | simulated crashes survived by my database, zero safety violations |
+| **1.00–1.04×** | level with NVIDIA cuBLAS, from a compiler I wrote (T4) |
+| **964,089** | buildings measured by satellite radar in 6 Indian cities |
 
 <br>
 
-<a href="https://shakhtar-sankur.github.io/record.html#merged"><img src="assets/verify-cable.svg" alt="All 37 contributions, each confirmed merged by GitHub and checked again every day" width="100%"></a>
+<a href="https://shakhtar-sankur.github.io/record.html#merged"><img src="assets/daily-check.svg" alt="All 37 contributions, each confirmed merged by GitHub and checked again every day" width="100%"></a>
 
 ## Selected work
 

@@ -1,7 +1,7 @@
 """Daily check for the profile README.
 
 Asks GitHub's API about each pull request in fixes.json and draws
-assets/verify-cable.svg: how many are confirmed merged, the list, and the time of the check.
+assets/daily-check.svg: how many are confirmed merged, the list, and the time of the check.
 Run daily by .github/workflows/verify.yml.
 
 If GitHub does not answer for any pull request, the script exits with an error and
@@ -94,6 +94,6 @@ for i, r in enumerate(rows):
     o.append(f'{mark}<text x="{x + 26}" y="{y}" font-size="18.5" font-weight="500" fill="#fff">{esc(r["label"])}</text>'
              f'<text x="{x + CW}" y="{y}" text-anchor="end" font-size="17" fill="#a3a3a3">{"#%d" % r["n"] if r["ok"] else "not confirmed"}</text>')
 o.append('</svg>')
-out = os.path.join(ROOT, 'assets', 'verify-cable.svg')
+out = os.path.join(ROOT, 'assets', 'daily-check.svg')
 open(out, 'w', encoding='utf-8').write('\n'.join(o))
 print('%s: %d of %d confirmed on %s' % (out, good, len(rows), nice(now)))

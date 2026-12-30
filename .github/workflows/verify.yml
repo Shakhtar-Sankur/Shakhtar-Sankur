@@ -27,6 +27,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/verify-cable.svg
+          git add assets/daily-check.svg
           git diff --cached --quiet || git commit -m "Daily check: re-checked every merged pull request"
           git push
