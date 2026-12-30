@@ -4,6 +4,14 @@
 
 # Sankur Kundu. On the record.
 
+**I find the errors hidden in software the world runs on, and I prove every one:** 11 new defects in 9 major codes so far, all reported to the teams that run them.
+
+| 37 | 11 | 1.6 million | 531 million |
+|:---:|:---:|:---:|:---:|
+| contributions merged: NASA JPL, NSA, Google, Intel, NVIDIA, Apple, Meta, ESA | new defects found by my own tools in 9 major codes | results checked in AI engines from Google, Apple, Meta and Microsoft | pairs of objects in orbit checked in 28 seconds on one GPU |
+| **53 / 53** | **610,064** | **1.00–1.04×** | **964,089** |
+| NASA CARA collision cases matched, 15–19× faster per core | simulated crashes survived by my database, zero safety violations | level with NVIDIA cuBLAS, from a compiler I wrote (T4) | buildings measured by satellite radar in 6 Indian cities |
+
 - Checked by NASA’s CARA team: my reproduction of its collision probabilities is “fully consistent with what we see in CARA operations.”
 
 - Contributor to Harvard’s *Machine Learning Systems* textbook: Prof. Vijay Janapa Reddi merged my lab, reran it (“every result in your table reproduces”) and listed me among its contributors.
@@ -58,15 +66,10 @@
 
 </details>
 
-### Built from scratch: quantum hardware and trusted photos
-
-- **[Qubit Foundry](https://github.com/Shakhtar-Sankur/qubit-foundry)** · design tool for silicon quantum-dot qubits, from nanoscale gate layout to qubit numbers. From a published Princeton device's layout alone, with nothing fitted, it predicts the charging energy (**7.9 meV**; measured 7.6–7.9) and plunger lever arm (**0.067 meV/mV**; measured 0.067). Tunnel coupling within **0.1%** of the exact double-well result, two-electron exchange by exact diagonalisation, and how atomic steps at the silicon surface cut the valley splitting; every part tested against an exact answer.
-- **[Provena](https://github.com/Shakhtar-Sankur/provena)** · photos that prove they are unchanged. The phone seals each photo at capture with a key that never leaves its secure hardware (Android Keystore, StrongBox), time-stamps it through an independent authority (RFC 3161) and proves the key is genuine with Google key attestation. Photos carry **C2PA Content Credentials** written by my own encoder, which the official C2PA library validates in CI. [Web app live](https://shakhtar-sankur.github.io/provena/), Android app tested on an emulator in CI, every forgery attempt in the test suite caught.
-
 ### Finding errors in AI engines and robot simulators
 
-- **[Runtime Auditor](https://github.com/Shakhtar-Sankur/runtime-auditor)** · checks the engines that run AI on phones and laptops (Google **LiteRT**, Apple **MLX**, Meta **ExecuTorch**, Microsoft **ONNX Runtime**) against exact answers, 1.6 million results so far. Found that LiteRT can silently return 0 where the right average is 16,384 ([reported](https://github.com/google-ai-edge/LiteRT/issues/13504)) and one integer division that crashes ONNX Runtime ([reported](https://github.com/microsoft/onnxruntime/issues/34947)). Both await a reply.
-- **[Sim Hunter](https://github.com/Shakhtar-Sankur/sim-hunter)** · tests the simulators robots learn in against the laws of physics on random scenes. Found that a solver in Google DeepMind's **MuJoCo** can stop at zero contact force when the true force is not zero, traced to the line of code, with a prototype fix ([reported](https://github.com/google-deepmind/mujoco/issues/4247), awaiting a reply). In **MuJoCo Warp**, the GPU version built with NVIDIA, found a force sensor reading about 10¹⁷ N where the answer is 1 N ([reported](https://github.com/google-deepmind/mujoco_warp/issues/2227), awaiting a reply). In **Newton**, the simulator from NVIDIA, Google DeepMind and Disney Research, found that a small robot arm moves 50% wrong when it stands 100 m from the map's origin, with the cause found and a fix tested ([reported](https://github.com/newton-physics/newton/issues/6266), awaiting a reply).
+- **[Runtime Auditor](https://github.com/Shakhtar-Sankur/runtime-auditor)** · 1.6 million results from the engines that run AI on phones and laptops (Google **LiteRT**, Apple **MLX**, Meta **ExecuTorch**, Microsoft **ONNX Runtime**), checked against exact answers. Caught LiteRT, which runs on billions of devices, silently returning 0 where the right average is 16,384 on large 16-bit inputs, and proved the same overflow damages real photos in two published AI models ([the test](https://github.com/Shakhtar-Sankur/runtime-auditor/tree/main/findings/litert-int16-accumulator)). [Google is investigating](https://github.com/google-ai-edge/LiteRT/issues/13504). Also found one integer division that crashes ONNX Runtime ([reported](https://github.com/microsoft/onnxruntime/issues/34947)).
+- **[Sim Hunter](https://github.com/Shakhtar-Sankur/sim-hunter)** · 38,800 physics checks on 2,000 random robots in MuJoCo alone, and new faults found in all three simulators tested. Those robots all passed; the faults came from other tests. Found that a solver in Google DeepMind's **MuJoCo** can stop at zero contact force when the true force is not zero, traced to the line of code, with a prototype fix ([reported](https://github.com/google-deepmind/mujoco/issues/4247), awaiting a reply). In **MuJoCo Warp**, the GPU version built with NVIDIA, found a force sensor reading about 10¹⁷ N where the answer is 1 N ([reported](https://github.com/google-deepmind/mujoco_warp/issues/2227), awaiting a reply). In **Newton**, the simulator from NVIDIA, Google DeepMind and Disney Research, found that a small robot arm moves 50% wrong when it stands 100 m from the map's origin, with the cause found and a fix tested ([reported](https://github.com/newton-physics/newton/issues/6266), awaiting a reply).
 
 ### Verifying the software governments and scientists rely on
 
@@ -76,6 +79,18 @@
 - **[exactsar](https://github.com/Shakhtar-Sankur/exactsar)** · integer-only InSAR: the same SHA-256 for 11 city datasets in all 8 environments, where floating point gives 4 different answers.
 - **[Snakebite decision support](https://github.com/Shakhtar-Sankur/snakebite-decision-support)** · research prototype (not for clinical use): which snake is likely from findings and time since bite; true snake in the top two in 11 of 12 held-out case reports.
 
+### Built from scratch: GPU, AI and database systems
+
+- **[tessel](https://github.com/Shakhtar-Sankur/tessel)** · a GPU compiler written in Rust that stands level with NVIDIA's own cuBLAS on matrix multiply (**1.00–1.04×** on a T4) and runs attention 1.3–1.9× faster than PyTorch. The LLM engine built on it matches vLLM token for token at 1.05× its throughput.
+- **[quorumdb](https://github.com/Shakhtar-Sankur/quorumdb)** · a distributed SQL database written from the storage up: **610,064 simulated crashes**, 144,354 network partitions and 10,000 clusters, with zero safety violations.
+- **[kessler](https://github.com/Shakhtar-Sankur/kessler)** · checks all **531 million pairs** of tracked objects in orbit for collisions in 28 seconds on one GPU. Matches NASA CARA on all 53 test cases, 15–19× faster per core.
+- **[relay](https://github.com/Shakhtar-Sankur/relay)** · LLM serving that survives failure: 60 workers killed, **384 of 384** answers identical.
+
+### Built from scratch: quantum hardware and trusted photos
+
+- **[Qubit Foundry](https://github.com/Shakhtar-Sankur/qubit-foundry)** · design tool for silicon quantum-dot qubits, from nanoscale gate layout to qubit numbers. From a published Princeton device's layout alone, with nothing fitted, it predicts the charging energy (**7.9 meV**; measured 7.6–7.9) and plunger lever arm (**0.067 meV/mV**; measured 0.067). Tunnel coupling within **0.1%** of the exact double-well result, two-electron exchange by exact diagonalisation, and how atomic steps at the silicon surface cut the valley splitting; every part tested against an exact answer.
+- **[Provena](https://github.com/Shakhtar-Sankur/provena)** · photos that prove they are unchanged. The phone seals each photo at capture with a key that never leaves its secure hardware (Android Keystore, StrongBox), time-stamps it through an independent authority (RFC 3161) and proves the key is genuine with Google key attestation. Photos carry **C2PA Content Credentials** written by my own encoder, which the official C2PA library validates in CI. [Web app live](https://shakhtar-sankur.github.io/provena/), Android app tested on an emulator in CI, every forgery attempt in the test suite caught.
+
 ### Infrastructure and hazard modelling
 
 - **[Structural Watch](https://github.com/Shakhtar-Sankur/structural-watch)** · satellite radar over 6 Indian cities: 1,176,490 buildings screened, 15,043 of the 964,089 with a reliable reading on ground sinking over 10 mm/yr; Delhi's Kapashera sinking 53 mm/yr; no mapped bridge or flyover near the AASHTO limit. Open data per city. Also **[Twin-Point](https://github.com/Shakhtar-Sankur/twin-point)**, an open-design self-checking radar reflector, and a pre-registered **[Bowbazar tunnel test](https://github.com/Shakhtar-Sankur/metro-tunnel-insar)**.
@@ -83,13 +98,13 @@
 ### [Gigzen](https://shakhtar-sankur.github.io/gigzen/) · Co-founder & founding engineer
 
 - **[Gigzen Mobility](https://shakhtar-sankur.github.io/gigzen-mobility/)** · Waggle, three Android delivery apps on one PostgreSQL backend: 53 tables, 154 SQL functions. Its access rules blocked [150 of 150 attacks](https://shakhtar-sankur.github.io/gigzen/test-report.html).
-- **[Gigzen Labs](https://shakhtar-sankur.github.io/populace/)** · Populace, an open-source simulated-user tester ([npm](https://www.npmjs.com/package/@gigzen/populace), 1,737 downloads in 2026): 3.17 million API calls in one day with zero failures.
+- **[Gigzen Labs](https://shakhtar-sankur.github.io/populace/)** · Populace, an open-source simulated-user tester ([npm](https://www.npmjs.com/package/@gigzen/populace)): 3.17 million API calls in one day with zero failures.
 
 #### [Gigzen Civic](https://shakhtar-sankur.github.io/gigzen-civic/) · আমার কলকাতা · For my city
 
 <a href="https://shakhtar-sankur.github.io/Mohanagar/"><img src="https://shakhtar-sankur.github.io/Mohanagar/share.jpg" alt="Mohanagar: Kolkata's buildings in 3D, an open digital twin of the city" width="100%"></a>
 
-**[Mohanagar · মহানগর](https://shakhtar-sankur.github.io/Mohanagar/)** · a Gigzen Civic project: an open digital twin of Kolkata: 3,40,581 buildings and all 144 wards in 3D, in English and Bengali. **Fire Reach** measures the clear width of every lane (GPU ray-casting, checked against exact CPU maths) and shows which buildings a fire engine, a small tender or a fire bike cannot get near. **Wards** finds any ward by address, place, PIN code, police station or constituency, with a Ward Tracer that maps the 209 wards notified in September 2026 against the official text, on real streets. [Source](https://github.com/Shakhtar-Sankur/Mohanagar) · open data · no ads, no tracking.
+**[Mohanagar · মহানগর](https://shakhtar-sankur.github.io/Mohanagar/)** · a Gigzen Civic project: an open digital twin of Kolkata: 3,40,581 buildings and all 144 wards in 3D, in English and Bengali. **Fire Reach** measures the clear width of every lane (GPU ray-casting, checked against exact CPU maths) and shows which buildings a fire engine, a small tender or a fire bike cannot get near. **Wards** finds any ward by address, place, PIN code, police station or constituency, with a Ward Tracer that maps the 209 newly notified wards against the official text, on real streets. [Source](https://github.com/Shakhtar-Sankur/Mohanagar) · open data · no ads, no tracking.
 
 Also from Gigzen Civic: **[Surakkha](https://github.com/Shakhtar-Sankur/Surakkha)** (flood depth) · **[Jol Jomeche](https://github.com/Shakhtar-Sankur/Jol-Jomeche)** (waterlogging) · **[Abanamon](https://github.com/Shakhtar-Sankur/Abanamon)** (ground motion) · **[Sekaler Kolkata](https://shakhtar-sankur.github.io/Sekaler-Kolkata/)** (old city maps) · **[Thakur Dekha](https://shakhtar-sankur.github.io/Thakur-Dekha/)** (Puja pandals in 3D). Planning tools for cities and states, not official forecasts: public code, each tested against independent records.
 
