@@ -1,4 +1,6 @@
-<a href="https://shakhtar-sankur.github.io"><img src="assets/banner.jpg" alt="Sankur Kundu. I find the errors hidden in the software the world relies on, and I help the people who run it put them right. Behind the name, the Earth with 17,038 satellites at their real positions." width="100%"></a>
+<a href="https://shakhtar-sankur.github.io"><img src="assets/banner.svg" alt="Sankur Kundu. I find the errors hidden in the software the world relies on, and I help the people who run it put them right. Behind the name, the Earth with 17,038 satellites at their real positions; 40 of them move along their real paths." width="100%"></a>
+
+<sub>17,038 satellites at their real positions on 30 December 2026. The moving lights are 40 of them, on the paths of 20 of that day’s closest passes, computed by my own [kessler](https://github.com/Shakhtar-Sankur/kessler).</sub>
 
 ### 37 contributions, reviewed and merged into the software of NASA, the US National Security Agency, Google, Intel, NVIDIA, Apple, Meta, IBM Quantum, the European Space Agency, ITER, Harvard, MIT, Oxford, Los Alamos and others.
 
