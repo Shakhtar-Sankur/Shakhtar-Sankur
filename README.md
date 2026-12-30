@@ -97,7 +97,7 @@
 
 ### [Gigzen](https://shakhtar-sankur.github.io/gigzen/) · Co-founder & founding engineer
 
-- **[Gigzen Mobility](https://shakhtar-sankur.github.io/gigzen-mobility/)** · Waggle, three Android delivery apps on one PostgreSQL backend: 53 tables, 154 SQL functions. Its access rules blocked [150 of 150 attacks](https://shakhtar-sankur.github.io/gigzen/test-report.html).
+- **[Gigzen Mobility](https://shakhtar-sankur.github.io/gigzen-mobility/)** · Waggle, three Android delivery apps on one PostgreSQL backend. A full copy of it was attacked 491 times; after one low-risk fix, none got through. Its access rules blocked [150 of 150 attacks](https://shakhtar-sankur.github.io/gigzen/test-report.html).
 - **[Gigzen Labs](https://shakhtar-sankur.github.io/populace/)** · Populace, an open-source simulated-user tester ([npm](https://www.npmjs.com/package/@gigzen/populace)): 3.17 million API calls in one day with zero failures.
 
 #### [Gigzen Civic](https://shakhtar-sankur.github.io/gigzen-civic/) · আমার কলকাতা · For my city
