@@ -14,7 +14,7 @@
 
 > *“I reran the experiments module and every result in your table reproduces.”*
 >
-> **Prof. Vijay Janapa Reddi**, Harvard University, on [my lab in his textbook](https://github.com/harvard-edge/cs249r_book/pull/2175)
+> **Prof. Vijay Janapa Reddi**, Harvard University, on [my lab in his textbook](https://github.com/harvard-edge/cs249r_book/pull/2175), where I am [listed among the contributors](https://harvard-edge.github.io/cs249r_book_dev/about/contributors.html)
 
 <br>
 
